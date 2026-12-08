@@ -1,0 +1,77 @@
+{
+  "id": "turn",
+  "title": "03 · Смена направления",
+  "description": "Через 2 секунды команда изменяется на 90 градусов.",
+  "duration": 6,
+  "players": [
+    {
+      "id": "A",
+      "profile": {
+        "lateral": 5
+      },
+      "initial": {
+        "x": -20,
+        "y": -10,
+        "vx": 6
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 2,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 0.75
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "direction": [
+            0,
+            1
+          ],
+          "intensity": 0.75
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "profile": {
+        "lateral": 2.5
+      },
+      "initial": {
+        "x": -20,
+        "y": -4,
+        "vx": 6
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 2,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 0.75
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "direction": [
+            0,
+            1
+          ],
+          "intensity": 0.75
+        }
+      ]
+    }
+  ],
+  "dt": 0.01,
+  "sample_interval": 0.05,
+  "provenance": {
+    "status": "synthetic",
+    "source": "Design fixture; not a measured human profile",
+    "calibration_version": null
+  }
+}

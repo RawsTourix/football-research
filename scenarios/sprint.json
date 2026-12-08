@@ -1,0 +1,59 @@
+{
+  "id": "sprint",
+  "title": "01 · Разгон",
+  "description": "A быстрее стартует, B имеет более высокую предельную скорость.",
+  "duration": 10,
+  "players": [
+    {
+      "id": "A",
+      "profile": {
+        "max_speed": 8,
+        "acceleration": 5
+      },
+      "initial": {
+        "x": -40,
+        "y": -3
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 10,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "profile": {
+        "max_speed": 9,
+        "acceleration": 3.5
+      },
+      "initial": {
+        "x": -40,
+        "y": 3
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 10,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        }
+      ]
+    }
+  ],
+  "dt": 0.01,
+  "sample_interval": 0.05,
+  "provenance": {
+    "status": "synthetic",
+    "source": "Design fixture; not a measured human profile",
+    "calibration_version": null
+  }
+}
