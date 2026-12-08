@@ -1,0 +1,37 @@
+{
+  "id": "braking",
+  "title": "02 · Торможение",
+  "description": "Начальная скорость 7 м/с; различные пределы торможения.",
+  "duration": 4,
+  "players": [
+    {
+      "id": "A",
+      "profile": {
+        "braking": 6
+      },
+      "initial": {
+        "x": -15,
+        "y": -3,
+        "vx": 7
+      }
+    },
+    {
+      "id": "B",
+      "profile": {
+        "braking": 3
+      },
+      "initial": {
+        "x": -15,
+        "y": 3,
+        "vx": 7
+      }
+    }
+  ],
+  "dt": 0.01,
+  "sample_interval": 0.05,
+  "provenance": {
+    "status": "synthetic",
+    "source": "Design fixture; not a measured human profile",
+    "calibration_version": null
+  }
+}

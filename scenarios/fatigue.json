@@ -1,0 +1,109 @@
+{
+  "id": "fatigue",
+  "title": "05 · Утомление и восстановление",
+  "description": "Повторные рывки, A чувствителен к условным резервам; B — контроль.",
+  "duration": 24,
+  "players": [
+    {
+      "id": "A",
+      "profile": {
+        "fatigue_fast": 0.55,
+        "fatigue_slow": 0.2
+      },
+      "initial": {
+        "x": -35,
+        "y": -3
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 3,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "direction": [
+            -1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "direction": [
+            -1,
+            0
+          ],
+          "intensity": 1
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "initial": {
+        "x": -35,
+        "y": 3
+      },
+      "commands": [
+        {
+          "start": 0,
+          "end": 3,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "direction": [
+            -1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "direction": [
+            1,
+            0
+          ],
+          "intensity": 1
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "direction": [
+            -1,
+            0
+          ],
+          "intensity": 1
+        }
+      ]
+    }
+  ],
+  "dt": 0.01,
+  "sample_interval": 0.05,
+  "provenance": {
+    "status": "synthetic",
+    "source": "Design fixture; not a measured human profile",
+    "calibration_version": null
+  }
+}
