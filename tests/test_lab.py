@@ -26,6 +26,15 @@ class PhysicsTests(unittest.TestCase):
             old=p.speed
         self.assertLess(p.speed,.001)
 
+    def test_brake_near_zero_preserves_direction(self):
+        for sign in (-1,1):
+            p=Player("p",Profile(),vx=sign*5e-10,heading=0)
+            for _ in range(100):
+                old=p.speed
+                p.step((0,0),0,.01)
+                self.assertGreaterEqual(sign*p.vx,0)
+                self.assertLessEqual(p.speed,old+1e-20)
+
     def test_turn(self):
         p=Player("p",Profile(),vx=6)
         p.step((0,1),.75,.01)

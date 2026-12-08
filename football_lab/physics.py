@@ -78,7 +78,7 @@ class Player:
             self.heading=(self.heading+clamp(delta,-p.turn_rate*dt,p.turn_rate*dt)+pi)%(2*pi)-pi
         cap=p.max_speed*self.capacity
         rx,ry=(dx*intensity*cap-oldx)/0.15,(dy*intensity*cap-oldy)/0.15
-        if speed>EPS:
+        if speed>0:
             ex,ey=oldx/speed,oldy/speed
         elif hypot(rx,ry)>EPS:
             n=hypot(rx,ry)
